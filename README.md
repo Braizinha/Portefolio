@@ -23,3 +23,6 @@ Português (nativo) · Inglês (C1/C2)
 
 ## 📫 Contacto
 - Email: _(joaobraizinha@gmail.com)_
+
+## Ficheiros
+- Estágio (Google Drive): _https://drive.google.com/file/d/1wJL29XCZbENFD_2eHvP5xzA5TDq2evCj/view?usp=sharing_
