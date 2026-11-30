@@ -1,4 +1,4 @@
-# # 👋 Olá, sou o João Braizinha
+# # João Braizinha
 
 Estudante de **Engenharia Informática** na Universidade Politécnica de Beja, com formação prévia em **Redes e Sistemas Informáticos**. Este repositório reúne os projetos que desenvolvi durante o estágio e os meus projetos pessoais de homelab.
 
